@@ -1,0 +1,12 @@
+# requirements-gpu.txt — Dependencias para renderer GPU
+#
+# Prerequisito (compilación de extensión C):
+#   Fedora/Bazzite : sudo dnf install python3-devel
+#   Ubuntu/Debian  : sudo apt install python3-dev
+#
+# Luego instalar:
+#   pip install -r requirements-gpu.txt
+#
+# O simplemente ejecutar ./run.sh — lo intentará automáticamente.
+
+moderngl>=5.3.0
